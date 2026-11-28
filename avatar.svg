@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfe0ff"/>
+      <stop offset="1" stop-color="#ffd9e6"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="0.5" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#ffd7a8"/>
+      <stop offset="1" stop-color="#f2a65e"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="1" stop-color="#ffeed8"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+
+  <!-- ears -->
+  <g>
+    <ellipse cx="150" cy="150" rx="52" ry="50" fill="#f2a65e"/>
+    <ellipse cx="150" cy="154" rx="30" ry="28" fill="#ffb3c4"/>
+    <ellipse cx="362" cy="150" rx="52" ry="50" fill="#f2a65e"/>
+    <ellipse cx="362" cy="154" rx="30" ry="28" fill="#ffb3c4"/>
+  </g>
+
+  <!-- body / head (one round blob) -->
+  <ellipse cx="256" cy="290" rx="178" ry="168" fill="url(#fur)"/>
+  <!-- white face & belly -->
+  <path d="M256 196c-74 0-128 48-128 116 0 70 56 124 128 124s128-54 128-124c0-68-54-116-128-116z" fill="url(#belly)"/>
+
+  <!-- chubby cheeks -->
+  <ellipse cx="168" cy="300" rx="56" ry="48" fill="#fff6ea"/>
+  <ellipse cx="344" cy="300" rx="56" ry="48" fill="#fff6ea"/>
+  <ellipse cx="160" cy="306" rx="26" ry="16" fill="#ff9fb4" opacity=".75"/>
+  <ellipse cx="352" cy="306" rx="26" ry="16" fill="#ff9fb4" opacity=".75"/>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="200" cy="254" rx="22" ry="26" fill="#2b1d17"/>
+    <circle cx="208" cy="244" r="8" fill="#fff"/>
+    <circle cx="193" cy="262" r="4" fill="#fff" opacity=".8"/>
+    <ellipse cx="312" cy="254" rx="22" ry="26" fill="#2b1d17"/>
+    <circle cx="320" cy="244" r="8" fill="#fff"/>
+    <circle cx="305" cy="262" r="4" fill="#fff" opacity=".8"/>
+  </g>
+
+  <!-- nose & mouth -->
+  <ellipse cx="256" cy="286" rx="13" ry="9" fill="#ff7f9c"/>
+  <path d="M256 295v10M256 305c-6 10-18 12-24 4M256 305c6 10 18 12 24 4" stroke="#7a4a3a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- tiny teeth -->
+  <rect x="249" y="310" width="14" height="12" rx="3" fill="#fff" stroke="#e7d6c8" stroke-width="2"/>
+
+  <!-- whiskers -->
+  <g stroke="#c98a5a" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M120 286l-40-8M122 300l-42 4"/>
+    <path d="M392 286l40-8M390 300l42 4"/>
+  </g>
+
+  <!-- paws holding a sunflower seed -->
+  <g>
+    <ellipse cx="256" cy="380" rx="20" ry="34" fill="#4a3a33" transform="rotate(-8 256 380)"/>
+    <path d="M250 352c4 14 4 40-2 56" stroke="#f5efe6" stroke-width="5" stroke-linecap="round" fill="none" transform="rotate(-8 256 380)"/>
+    <ellipse cx="222" cy="378" rx="22" ry="18" fill="#ffc9a0"/>
+    <ellipse cx="290" cy="378" rx="22" ry="18" fill="#ffc9a0"/>
+    <path d="M210 372h8M214 382h8M294 372h-8M290 382h-8" stroke="#e8a77a" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- sparkle -->
+  <path d="M410 96l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#fff" opacity=".9"/>
+  <path d="M96 392l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff" opacity=".8"/>
+</svg>
